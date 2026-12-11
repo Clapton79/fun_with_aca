@@ -7,8 +7,8 @@ RUN apk add --no-cache python3 py3-pip \
     && ln -s /opt/az/bin/az /usr/local/bin/az \
     && apk del .build
 
-ENV ARM_USE_MSI=true
-ENV ARM_USE_CLI=false
+ENV ARM_USE_MSI=false
+ENV ARM_USE_CLI=true
 ENV ARM_SUBSCRIPTION_ID="06c88242-ddd5-446f-83d5-f2c66871bb58"
 ENV ARM_CLIENT_ID="57032c03-c0b2-4351-a3d5-c0f35ecf96cb"
 ENV ARM_TENANT_ID="afebdd51-2fd1-4aba-b2be-44b54268379b"
